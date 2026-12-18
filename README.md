@@ -1,6 +1,6 @@
 # VoiceGuard
 
-**Problem 4 — AI Voice Agent Safety & Invariant Verification**
+** AI Voice Agent Safety & Invariant Verification**
 
 VoiceGuard is a deterministic, high-throughput safety verification engine for continuously auditing autonomous AI voice agents operating at 100,000+ calls/day (~1.16 calls/sec average, with burst capacity >2,400 calls/sec).
 
